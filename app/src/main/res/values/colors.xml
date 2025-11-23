@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Couleurs principales -->
+    <color name="black">#111111</color>
+    <color name="white">#FFFFFF</color>
+    <color name="bg_start">#F7F9FF</color>
+
+    <!-- Couleurs des boutons -->
+    <color name="facebook_blue">#007AFF</color>
+    <color name="google_border">#E0E0E0</color>
+
+    <!-- Couleurs pour la barre inférieure -->
+    <color name="nav_bg">#FFFFFF</color>
+    <color name="nav_icon">#8C8C8C</color>   <!-- gris icônes -->
+    <color name="nav_text">#666666</color>
+
+
+</resources>
